@@ -4,6 +4,7 @@ import {
   Send,
   CheckCircle2,
   ShieldCheck,
+  Mail,
 } from 'lucide-react';
 import { IslamicPattern } from '../components/IslamicPattern';
 import { AnimatedSection } from '../components/AnimatedSection';
@@ -279,7 +280,7 @@ export const AdmissionsPage: React.FC<AdmissionsPageProps> = ({ onNavigate }) =>
                     </label>
                     <input
                       type="email"
-                      placeholder="e.g. student@gmail.com"
+                      placeholder="e.g. student@quraaneducation.co.uk"
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                       className="w-full px-3.5 py-2.5 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#032918] transition-all"
@@ -385,6 +386,14 @@ export const AdmissionsPage: React.FC<AdmissionsPageProps> = ({ onNavigate }) =>
                     <path d="M12.031 2C6.496 2 2 6.496 2 12.031c0 1.97.57 3.807 1.558 5.36L2 22l4.75-1.523A9.97 9.97 0 0 0 12.031 22C17.566 22 22 17.566 22 12.031 22 6.496 17.566 2 12.031 2zm5.72 14.34c-.24.67-1.39 1.28-1.92 1.36-.51.08-1.17.11-3.79-.95-2.24-.9-3.69-3.17-3.8-3.32-.11-.15-.92-1.22-.92-2.33 0-1.11.58-1.65.79-1.88.2-.23.45-.29.6-.29.15 0 .3 0 .43.01.14.01.32-.05.5.39.18.44.62 1.52.68 1.63.06.11.1.25.02.4-.07.15-.11.24-.22.37-.11.13-.23.29-.33.39-.11.11-.23.23-.1.45.13.22.58.96 1.25 1.56.86.77 1.59 1.01 1.81 1.12.22.11.35.1.48-.05.13-.15.56-.65.71-.88.15-.22.3-.18.5-.11.2.07 1.29.61 1.51.72.22.11.37.17.43.26.05.1.05.58-.19 1.25z" />
                   </svg>
                   <span>Chat: {ACADEMY_CONFIG.whatsapp}</span>
+                </a>
+
+                <a
+                  href={`mailto:${ACADEMY_CONFIG.email}`}
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition-colors w-full justify-center shadow-md cursor-pointer border border-emerald-600/40 lq-btn"
+                >
+                  <Mail className="w-4 h-4 text-[#FCB205]" />
+                  <span>Email: {ACADEMY_CONFIG.email}</span>
                 </a>
               </div>
 

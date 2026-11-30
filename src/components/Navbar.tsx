@@ -118,12 +118,12 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Email (Visible on mobile & desktop, WITH green border) */}
           <a
-            href="mailto:info@quraneducation.uk"
+            href="mailto:Info@quraaneducation.co.uk"
             className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1 rounded-full bg-emerald-900/80 hover:bg-emerald-800 text-white font-medium text-[11px] sm:text-xs shadow-xs border-2 border-emerald-400"
-            title="Email: info@quraneducation.uk"
+            title="Email: Info@quraaneducation.co.uk"
           >
             <Mail className="w-3.5 h-3.5 text-[#FCB205] shrink-0" />
-            <span className="font-sans">info@quraneducation.uk</span>
+            <span className="font-sans">Info@quraaneducation.co.uk</span>
           </a>
         </div>
       </div>
@@ -370,11 +370,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="pt-4 border-t border-slate-100 flex flex-col gap-3">
               {/* Direct Email Link on Mobile Menu */}
               <a
-                href="mailto:info@quraneducation.uk"
+                href="mailto:Info@quraaneducation.co.uk"
                 className="flex items-center justify-center gap-2 py-2 px-3 rounded-lg bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition-colors"
               >
                 <Mail className="w-4 h-4 text-[#FCB205]" />
-                <span>info@quraneducation.uk</span>
+                <span>Info@quraaneducation.co.uk</span>
               </a>
 
               <button

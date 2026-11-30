@@ -299,10 +299,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenEnroll }) => {
                       <Mail className="w-4 h-4 text-[#032918]" />
                     </div>
                     <a
-                      href="mailto:info@quraneducation.uk"
+                      href="mailto:Info@quraaneducation.co.uk"
                       className="text-white hover:text-[#FCB205] transition-colors text-sm sm:text-[15px] font-medium break-all"
                     >
-                      info@quraneducation.uk
+                      Info@quraaneducation.co.uk
                     </a>
                   </div>
                 </AnimatedItem>
@@ -674,14 +674,14 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenEnroll }) => {
               {/* Email with Green Border */}
               <AnimatedItem animation="slideUp" delay={0.15}>
                 <a
-                  href="mailto:info@quraneducation.uk"
+                  href="mailto:Info@quraaneducation.co.uk"
                   className="flex items-center gap-3 p-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-950/40 hover:bg-emerald-900/50 transition-colors"
                 >
                   <div className="w-8 h-8 rounded-full bg-white text-[#032918] flex items-center justify-center shrink-0 shadow-sm">
                     <Mail className="w-4 h-4 text-[#032918]" />
                   </div>
                   <span className="text-white text-sm font-medium break-all">
-                    info@quraneducation.uk
+                    Info@quraaneducation.co.uk
                   </span>
                 </a>
               </AnimatedItem>

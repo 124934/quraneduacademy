@@ -141,9 +141,15 @@ export const EnrollmentModal: React.FC<EnrollmentModalProps> = ({
                       <span className="font-bold text-sm text-[#072C1E] block">
                         Quran Education Admissions
                       </span>
-                      <span className="font-mono text-xs text-emerald-700 font-semibold">
+                      <span className="font-mono text-xs text-emerald-700 font-semibold block">
                         +92 318 7779954
                       </span>
+                      <a
+                        href="mailto:Info@quraaneducation.co.uk"
+                        className="text-[11px] text-emerald-800 hover:text-emerald-950 hover:underline block"
+                      >
+                        Info@quraaneducation.co.uk
+                      </a>
                     </div>
                   </div>
                   <span className="text-[10px] font-mono text-slate-400">
@@ -276,7 +282,7 @@ export const EnrollmentModal: React.FC<EnrollmentModalProps> = ({
                 </label>
                 <input
                   type="email"
-                  placeholder="e.g. student@gmail.com"
+                  placeholder="e.g. student@quraaneducation.co.uk"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   className="w-full px-3.5 py-2.5 text-xs bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#032918] transition-all"

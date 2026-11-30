@@ -144,7 +144,7 @@ export const ContactPage: React.FC = () => {
               </label>
               <input
                 type="email"
-                placeholder="e.g. family@gmail.com"
+                placeholder="e.g. family@quraaneducation.co.uk"
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 className="w-full px-3.5 py-2.5 text-xs bg-slate-50 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#032918] focus:bg-white transition-all"

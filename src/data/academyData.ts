@@ -27,7 +27,7 @@ export const ACADEMY_CONFIG = {
   phoneSecondary: '+92 309 6000449',
   phoneSecondaryRaw: '+923096000449',
   whatsappSecondaryUrl: 'https://wa.me/923096000449',
-  email: 'info@quraneducation.uk',
+  email: 'Info@quraaneducation.co.uk',
   address: 'Global Online Academy & Regional Centers (UK, USA, Canada, Australia, UAE, Pakistan)',
   workingHours: '24 Hours / 7 Days a Week (Worldwide Timezones Supported)',
   socialLinks: {
